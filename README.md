@@ -1,7 +1,5 @@
 # Hey there! 👋 I'm scholar7r
 
-<div style="font-family: monospace;">
-
 Welcome to my GitHub profile! I'm a passionate **Golang backend engineer** dedicated to building robust, scalable services and contributing to the open-source community.
 
 ![Golang](https://img.shields.io/badge/Golang-00ADD8?style=flat&logo=go&logoColor=white)
@@ -28,5 +26,3 @@ I'm always open to collaborating on exciting projects, discussing backend archit
 ---
 
 **⭐ If you find my work useful, consider starring some of my repositories. Thank you for visiting!**
-
-</div>
