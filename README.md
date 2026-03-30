@@ -9,8 +9,6 @@ Welcome to my GitHub profile! I'm a passionate **Golang backend engineer** dedic
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat&logo=fedora&logoColor=white)
 
-![scholar7r's GitHub stats](https://github-readme-stats.vercel.app/api?username=scholar7r&show_icons=true&theme=default)
-
 ## 🤝 Let's Connect
 
 I'm always open to collaborating on exciting projects, discussing backend architecture, and connecting with fellow developers!
